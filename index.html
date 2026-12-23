@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Divitha &amp; Vineeth — Wedding Invitation</title>
+    <meta
+      name="description"
+      content="Together with their families, Divitha Clarene Y. P. and Vineeth Kumar joyfully invite you to celebrate their Wedding Mass on January 28, 2027 and Reception on January 31, 2027 in Bengaluru."
+    />
+
+    <meta property="og:title" content="Divitha &amp; Vineeth — Wedding Invitation" />
+    <meta
+      property="og:description"
+      content="Wedding Mass: Thursday, Jan 28, 2027 at 10:30 AM · Lunch: 12:00 Noon · Reception: Sunday, Jan 31, 2027 at 6:00 PM · Bengaluru"
+    />
+    <meta property="og:type" content="website" />
+
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%235A4035'/%3E%3Ctext x='32' y='40' font-size='22' text-anchor='middle' fill='%23D4A853' font-family='Georgia,serif'%3EDV%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css?v=2" />
+    <link rel="stylesheet" href="assets/css/v2.css?v=2" />
+    <link rel="stylesheet" href="assets/css/v3-motion.css?v=3.4" />
+    <link rel="stylesheet" href="assets/css/v4-polish.css?v=4.2" />
+    <link rel="stylesheet" href="assets/css/v5-playback.css?v=5" />
+    <link rel="stylesheet" href="assets/css/custom.css?v=1" />
+
+    <script src="assets/js/config.js?v=1" defer></script>
+    <script src="assets/js/app.js?v=1" defer></script>
+    <script src="assets/js/v3-motion.js?v=3.4" defer></script>
+    <script src="assets/js/v5-playback.js?v=5.2" defer></script>
+    <script src="assets/js/v4-gallery.js?v=4.1" defer></script>
+  </head>
+
+  <body class="intro-locked">
+    <main id="invitation">
+      <audio id="backgroundMusic" loop preload="metadata"></audio>
+
+      <button
+        id="musicToggle"
+        class="music-toggle"
+        type="button"
+        aria-label="Play background music"
+        aria-pressed="false"
+      >
+        <span class="music-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span id="musicLabel">Music</span>
+      </button>
+
+      <!-- HERO / OPENING FILM -->
+      <section
+        id="hero"
+        class="hero is-closed"
+        role="button"
+        tabindex="0"
+        aria-label="Tap to open the wedding invitation"
+      >
+        <video id="introVideo" class="hero-video" muted playsinline preload="auto">
+          <source id="introVideoSource" type="video/mp4" />
+        </video>
+
+        <div class="hero-veil"></div>
+
+        <div id="openingMark" class="opening-mark">
+          <span class="opening-label"></span>
+          <span class="opening-ripple"></span>
+        </div>
+        <div class="v3-opening-cue" aria-hidden="true">
+          <span class="v3-opening-play"></span>
+          <span>Tap to open</span>
+        </div>
+
+        <div class="hero-content">
+          <!-- DV Botanical Wreath Monogram (inspired by Image 2) -->
+          <div class="hero-monogram" aria-hidden="true">
+            <svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.35">
+              <circle cx="60" cy="60" r="46" opacity=".88" />
+              <circle cx="60" cy="60" r="42.5" opacity=".45" />
+              <!-- Left botanical branch -->
+              <path d="M22 80 C16 66, 17 48, 26 35" stroke-linecap="round" />
+              <path d="M21 71 C14 68, 12 63, 14 58 C18 61, 21 66, 21 71Z" fill="currentColor" opacity=".45" stroke="none" />
+              <path d="M18 56 C12 52, 11 46, 14 42 C18 46, 19 51, 18 56Z" fill="currentColor" opacity=".45" stroke="none" />
+              <path d="M22 44 C19 37, 21 31, 26 28 C27 34, 25 40, 22 44Z" fill="currentColor" opacity=".5" stroke="none" />
+              <!-- Right botanical branch -->
+              <path d="M98 80 C104 66, 103 48, 94 35" stroke-linecap="round" />
+              <path d="M99 71 C106 68, 108 63, 106 58 C102 61, 99 66, 99 71Z" fill="currentColor" opacity=".45" stroke="none" />
+              <path d="M102 56 C108 52, 109 46, 106 42 C102 46, 101 51, 102 56Z" fill="currentColor" opacity=".45" stroke="none" />
+              <path d="M98 44 C101 37, 99 31, 94 28 C93 34, 95 40, 98 44Z" fill="currentColor" opacity=".5" stroke="none" />
+              <!-- Intertwined DV initials -->
+              <text x="60" y="72" text-anchor="middle" fill="currentColor" stroke="none" font-family="'Allura', cursive" font-size="44" letter-spacing="-3">DV</text>
+            </svg>
+          </div>
+
+          <p class="hero-verse" data-bind="copy.verse"></p>
+          <p class="hero-verse-ref" data-bind="copy.verseRef"></p>
+
+          <div class="hero-divider">
+            <span class="hero-cross" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round">
+                <path d="M12 3v18M6.5 8.5h11" />
+              </svg>
+            </span>
+          </div>
+
+          <p class="hero-welcome" data-bind="copy.welcomeLine"></p>
+
+          <div class="couple-names">
+            <div>
+              <h1 id="brideName">Divitha<span>Clarene Y. P.</span></h1>
+              <span class="hero-degree" data-bind="couple.bride.degree"></span>
+              <p data-bind="couple.bride.relation"></p>
+              <small data-bind="couple.bride.parents"></small>
+            </div>
+
+            <span class="name-ampersand">&amp;</span>
+
+            <div>
+              <h1 id="groomName">Vineeth<span>Kumar</span></h1>
+              <span class="hero-degree" data-bind="couple.groom.degree"></span>
+              <p data-bind="couple.groom.relation"></p>
+              <small data-bind="couple.groom.parents"></small>
+            </div>
+          </div>
+
+          <p class="hero-invitation" data-bind="copy.invitation"></p>
+          <p class="hero-closing" data-bind="copy.heroClosing"></p>
+
+          <a class="scroll-cue" href="#welcome">
+            <span>Scroll</span>
+            <i aria-hidden="true"></i>
+          </a>
+        </div>
+      </section>
+
+      <div class="floral-divider" aria-hidden="true">
+        <img src="assets/images/floral-divider-v2.webp" alt="" />
+      </div>
+
+      <!-- WELCOME SECTION -->
+      <section id="welcome" class="welcome-section section-pad">
+        <div class="section-shell welcome-shell">
+          <div class="welcome-copy reveal">
+            <div class="welcome-monogram" aria-hidden="true">
+              <svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.35">
+                <circle cx="60" cy="60" r="46" opacity=".88" />
+                <circle cx="60" cy="60" r="42.5" opacity=".4" />
+                <path d="M22 80 C16 66, 17 48, 26 35" stroke-linecap="round" />
+                <path d="M21 71 C14 68, 12 63, 14 58 C18 61, 21 66, 21 71Z" fill="currentColor" opacity=".45" stroke="none" />
+                <path d="M18 56 C12 52, 11 46, 14 42 C18 46, 19 51, 18 56Z" fill="currentColor" opacity=".45" stroke="none" />
+                <path d="M22 44 C19 37, 21 31, 26 28 C27 34, 25 40, 22 44Z" fill="currentColor" opacity=".5" stroke="none" />
+                <path d="M98 80 C104 66, 103 48, 94 35" stroke-linecap="round" />
+                <path d="M99 71 C106 68, 108 63, 106 58 C102 61, 99 66, 99 71Z" fill="currentColor" opacity=".45" stroke="none" />
+                <path d="M102 56 C108 52, 109 46, 106 42 C102 46, 101 51, 102 56Z" fill="currentColor" opacity=".45" stroke="none" />
+                <path d="M98 44 C101 37, 99 31, 94 28 C93 34, 95 40, 98 44Z" fill="currentColor" opacity=".5" stroke="none" />
+                <text x="60" y="72" text-anchor="middle" fill="currentColor" stroke="none" font-family="'Allura', cursive" font-size="44" letter-spacing="-3">DV</text>
+              </svg>
+            </div>
+            <span class="eyebrow">Wedding Invitation</span>
+            <h2 data-bind="copy.welcomeTitle"></h2>
+            <p data-bind="copy.welcomeBody"></p>
+            <div id="welcomeSignature" class="signature"></div>
+          </div>
+        </div>
+      </section>
+
+      <div class="floral-divider" aria-hidden="true">
+        <img src="assets/images/floral-divider-v2.webp" alt="" />
+      </div>
+
+      <!-- SCRATCH TO REVEAL DATE -->
+      <section id="date" class="scratch-section section-pad">
+        <div class="section-shell">
+          <header class="section-heading reveal">
+            <span class="eyebrow">A date to hold close</span>
+            <h2 id="scratchHeading">Scratch to Reveal</h2>
+            <span class="ornament" aria-hidden="true"><i></i></span>
+          </header>
+
+          <div class="scratch-frame-shell reveal">
+            <img
+              src="assets/images/scratch-frame-v2.webp"
+              alt=""
+              class="scratch-frame-overlay"
+              aria-hidden="true"
+            />
+
+            <div id="scratchCard" class="scratch-wrap">
+              <div class="date-reveal" aria-live="polite">
+                <span class="date-kicker">You're Invited!</span>
+                <strong class="date-main" data-bind="wedding.date"></strong>
+                <div class="date-day">
+                  <span data-bind="wedding.day"></span>
+                  <a aria-hidden="true">✦</a>
+                  <span data-bind="wedding.time"></span>
+                </div>
+              </div>
+
+              <canvas
+                id="scratchCanvas"
+                class="scratch-canvas"
+                role="button"
+                tabindex="0"
+                aria-label="Scratch to reveal the wedding date. Press Enter to reveal."
+              ></canvas>
+            </div>
+          </div>
+
+          <p id="scratchNote" class="scratch-note reveal">
+            Use your finger or cursor to uncover the moment.
+          </p>
+
+          <div class="cta-row">
+            <button id="saveDateBtn" class="calendar-cta" type="button" data-cal-icon hidden>
+              Add to Calendar
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <div class="floral-divider" aria-hidden="true">
+        <img src="assets/images/floral-divider-v2.webp" alt="" />
+      </div>
+
+      <!-- EDITORIAL GALLERY -->
+      <section class="amber-editorial-section section-pad" aria-label="The atmosphere">
+        <div class="section-shell">
+          <header class="section-heading">
+            <span class="eyebrow">The atmosphere</span>
+            <h2>An evening in bloom</h2>
+            <span class="ornament" aria-hidden="true"><i></i></span>
+          </header>
+          <div
+            class="amber-editorial-track"
+            id="amberEditorialTrack"
+            tabindex="0"
+            role="region"
+            aria-label="Wedding details. Swipe or use the arrow keys to explore."
+          >
+            <figure class="amber-editorial-slide">
+              <img src="media/gallery/01-v2.webp" alt="Ivory roses and mogra frame a candlelit sandstone courtyard wedding stage" loading="lazy" />
+              <figcaption><span>01 / The setting</span>Where the celebration begins</figcaption>
+            </figure>
+            <figure class="amber-editorial-slide">
+              <img src="media/gallery/02-v2.webp" alt="Fine jewelry and silk embroidery in warm candlelight" loading="lazy" />
+              <figcaption><span>02 / The details</span>Every little detail, held dear</figcaption>
+            </figure>
+            <figure class="amber-editorial-slide">
+              <img src="media/gallery/03-v2.webp" alt="An elegant courtyard dinner with ivory flowers and warm candlelight" loading="lazy" />
+              <figcaption><span>03 / Together</span>A table filled with love</figcaption>
+            </figure>
+          </div>
+          <div class="amber-editorial-dots" aria-label="Choose a wedding detail">
+            <button type="button" data-editorial-slide="0" aria-label="View the setting" aria-pressed="true"></button>
+            <button type="button" data-editorial-slide="1" aria-label="View the details" aria-pressed="false"></button>
+            <button type="button" data-editorial-slide="2" aria-label="View the dinner" aria-pressed="false"></button>
+          </div>
+        </div>
+      </section>
+
+      <div class="floral-divider" aria-hidden="true">
+        <img src="assets/images/floral-divider-v2.webp" alt="" />
+      </div>
+
+      <!-- COUNTDOWN -->
+      <section class="countdown-section section-pad">
+        <div class="section-shell countdown-shell">
+          <header class="section-heading reveal">
+            <span class="eyebrow">Until we say I do</span>
+            <h2>Counting every heartbeat</h2>
+            <span class="ornament" aria-hidden="true"><i></i></span>
+          </header>
+
+          <div class="countdown reveal" aria-label="Wedding countdown">
+            <div><strong id="countdownDays">00</strong><span>days</span></div>
+            <div><strong id="countdownHours">00</strong><span>hours</span></div>
+            <div><strong id="countdownMinutes">00</strong><span>minutes</span></div>
+            <div><strong id="countdownSeconds">00</strong><span>seconds</span></div>
+          </div>
+        </div>
+      </section>
+
+      <div class="floral-divider" aria-hidden="true">
+        <img src="assets/images/floral-divider-v2.webp" alt="" />
+      </div>
+
+      <!-- PROGRAM TIMELINE WITH SCROLLING FLORAL -->
+      <section class="program-section section-pad">
+        <div class="section-shell program-shell">
+          <header class="section-heading reveal">
+            <span class="eyebrow">The celebration</span>
+            <h2>Our Wedding Schedule</h2>
+            <span class="ornament" aria-hidden="true"><i></i></span>
+          </header>
+
+          <div id="programTimeline" class="timeline reveal"></div>
+        </div>
+      </section>
+
+      <div class="floral-divider" aria-hidden="true">
+        <img src="assets/images/floral-divider-v2.webp" alt="" />
+      </div>
+
+      <!-- PRIMARY VENUE CARD -->
+      <section class="venue-section section-pad">
+        <div class="section-shell">
+          <div class="venue-card reveal">
+            <span class="eyebrow">Wedding Mass Venue</span>
+
+            <div class="venue-divider" aria-hidden="true">
+              <span>✦</span>
+            </div>
+
+            <h2 data-bind="venue.name"></h2>
+
+            <p data-bind="venue.address"></p>
+
+            <a
+              id="mapLink"
+              class="venue-map-button"
+              target="_blank"
+              rel="noreferrer"
+            >
+              View on Google Maps
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <div class="floral-divider" aria-hidden="true">
+        <img src="assets/images/floral-divider-v2.webp" alt="" />
+      </div>
+
+      <!-- DRESS CODE -->
+      <section class="dress-section section-pad">
+        <div class="section-shell dress-shell">
+          <div class="dress-copy reveal">
+            <span class="eyebrow">Dress code</span>
+            <h2 data-bind="dressCode.title"></h2>
+            <p data-bind="dressCode.description"></p>
+          </div>
+
+          <div id="dressPalette" class="palette reveal" aria-label="Suggested colour palette"></div>
+        </div>
+      </section>
+
+      <div class="floral-divider" aria-hidden="true">
+        <img src="assets/images/floral-divider-v2.webp" alt="" />
+      </div>
+
+      <!-- THREE EVENT CARDS: WEDDING MASS, LUNCH, RECEPTION -->
+      <section id="events" class="events-section section-pad">
+        <div class="section-shell">
+          <header class="section-heading reveal">
+            <span class="eyebrow">The Festivities</span>
+            <h2>Days filled with joy</h2>
+            <span class="ornament" aria-hidden="true"><i></i></span>
+          </header>
+
+          <div id="preWeddingEvents" class="event-list reveal"></div>
+
+          <div class="cta-row reveal">
+            <button id="addAllCal" class="calendar-cta" type="button" data-cal-icon>
+              Add all events to calendar
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <div class="floral-divider" aria-hidden="true">
+        <img src="assets/images/floral-divider-v2.webp" alt="" />
+      </div>
+
+      <!-- FAMILY INVITATION DETAILS (ENGLISH & KANNADA) -->
+      <section id="family" class="family-section section-pad">
+        <div class="section-shell" style="text-align:center;">
+          <header class="section-heading reveal">
+            <span class="eyebrow">With Blessings &amp; Love</span>
+            <h2>The Families</h2>
+            <span class="ornament" aria-hidden="true"><i></i></span>
+          </header>
+
+          <div class="lang-toggle reveal" role="group" aria-label="Choose invitation language">
+            <button type="button" data-lang-tab="en" aria-pressed="true">English</button>
+            <button type="button" data-lang-tab="kn" aria-pressed="false">ಕನ್ನಡ</button>
+          </div>
+
+          <!-- English Card (from Image 4, 1, 3, 6) -->
+          <div class="family-card reveal" data-lang-panel="en">
+            <div class="family-cross" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round">
+                <path d="M18 4v28M9 13h18" />
+                <circle cx="18" cy="13" r="3.5" opacity=".4" />
+              </svg>
+            </div>
+
+            <p class="family-verse">
+              “What God has joined together, Let no one separate.”
+              <span>Matthew 19:6</span>
+            </p>
+
+            <p class="family-host">Mrs. Pushpa Kumari. R &amp; Late Mr. Yohan Raju. J</p>
+            <p class="family-address">No. 14/1, Mariyannapalya, Bengaluru - 560 024</p>
+            <p class="family-lead">
+              Solicit your gracious presence with family &amp; friends<br />
+              on the auspicious occasion of the marriage of our daughter
+            </p>
+
+            <div class="family-pair">
+              <div>
+                <p class="family-person-prefix">Chi. Sou.</p>
+                <h3 class="family-person-name">Divitha Clarene Y. P.</h3>
+                <p class="family-person-degree">BBA / MBA</p>
+                <p class="family-person-grand">
+                  Grand D/o. Smt. Lourdamma &amp; Late Sri. Rayappa<br />
+                  and Late Smt. Shanthamma &amp; Late Sri. Jayaraj Reddy
+                </p>
+              </div>
+
+              <span class="family-join" aria-hidden="true">&amp;</span>
+
+              <div>
+                <p class="family-person-prefix">Chi. Ry.</p>
+                <h3 class="family-person-name">Vineeth Kumar</h3>
+                <p class="family-person-degree">BE</p>
+                <p class="family-person-rel">
+                  S/o. Mrs. Sagaya Mary &amp; Late Mr. Anthony Raju
+                </p>
+                <p class="family-person-grand">
+                  Grand S/o. Late Smt. Anthonamma &amp; Late Sri. Mariswamappa<br />
+                  and Late Smt. Theresamma &amp; Late Sri. Anthonappa
+                </p>
+                <p class="family-address" style="margin:8px 0 0;">
+                  # 2&amp;3, Vineeth Nilaya, 2nd Cross, 2nd Main,<br />Arekere, Bengaluru - 560 076
+                </p>
+              </div>
+            </div>
+
+            <div class="family-divider" aria-hidden="true"></div>
+
+            <p class="family-reception-host">
+              <span class="eyebrow" style="display:block;margin-bottom:6px;">Reception (ಆರತಕ್ಷತೆ) Hosted By</span>
+              <strong>Smt. Lourdamma &amp; Late Sri. Rayappa</strong><br />
+              <strong>Late Smt. Shanthamma &amp; Late Sri. Jayaraj Reddy</strong><br />
+              Family Invites
+            </p>
+
+            <div class="family-divider" aria-hidden="true"></div>
+
+            <div class="family-compliments">
+              <span class="eyebrow">With Best Compliments From</span>
+              <p>Mr. Terence Frank</p>
+              <small>Relatives and Friends</small>
+            </div>
+
+            <a class="family-phone" href="tel:+919632925303">Mob: 96329 25303</a>
+          </div>
+
+          <!-- Kannada Card (from Image 5) -->
+          <div class="family-card lang-kannada reveal" data-lang-panel="kn" hidden>
+            <div class="family-cross" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round">
+                <path d="M18 4v28M9 13h18" />
+                <circle cx="18" cy="13" r="3.5" opacity=".4" />
+              </svg>
+            </div>
+
+            <p class="family-verse">
+              “ದೇವರು ಒಂದು ಗೂಡಿಸಿದ್ದನ್ನು ಮನುಷ್ಯನು ಬೇರ್ಪಡಿಸದಿರಲಿ.”
+              <span>ಮತ್ತಾಯ 19:6</span>
+            </p>
+
+            <p class="family-host">ಶ್ರೀಮತಿ ಪುಷ್ಪಕುಮಾರಿ. ಆರ್ ಮತ್ತು ದಿ|| ಶ್ರೀ ಯೋಹಾನ್ ರಾಜು. ಜೆ</p>
+            <p class="family-address">ನಂ. 14/1, ಮರಿಯಣ್ಣಪಾಳ್ಯ, ಬೆಂಗಳೂರು - 560 024.</p>
+            <p class="family-lead">ಇವರಿಂದ ಶುಭ ವಿವಾಹಕ್ಕೆ ಮಮತೆಯ ಕರೆಯೋಲೆ · ನಮ್ಮ ಜ್ಯೇಷ್ಠ ಪುತ್ರಿ</p>
+
+            <div class="family-pair">
+              <div>
+                <p class="family-person-prefix">ಚಿ|| ಸೌ||</p>
+                <h3 class="family-person-name">ಡಿವಿತ ಕ್ಲಾರಿನ್. ವೈ.ಪಿ</h3>
+                <p class="family-person-degree">BBA / MBA</p>
+                <p class="family-person-grand">
+                  ಶ್ರೀಮತಿ ಲೂರ್ದಮ್ಮ ಮತ್ತು ದಿ|| ಶ್ರೀ ರಾಯಪ್ಪ ಹಾಗೂ<br />
+                  ದಿ|| ಶ್ರೀಮತಿ ಶಾಂತಮ್ಮ ಮತ್ತು ದಿ|| ಶ್ರೀ ಜೈರಾಜ್ ರೆಡ್ಡಿ ರವರ ಮೊಮ್ಮಗಳು
+                </p>
+              </div>
+
+              <span class="family-join" aria-hidden="true">&amp;</span>
+
+              <div>
+                <p class="family-person-prefix">ಚಿ|| ರಾ||</p>
+                <h3 class="family-person-name">ವಿನಿತ್ ಕುಮಾರ್</h3>
+                <p class="family-person-degree">BE</p>
+                <p class="family-person-rel">
+                  (ಶ್ರೀಮತಿ ಸಗಾಯಮೇರಿ ಮತ್ತು ದಿ|| ಶ್ರೀ ಅಂತೋಣಿ ರಾಜು ರವರ ಏಕೈಕ ಪುತ್ರ)
+                </p>
+                <p class="family-person-grand">
+                  ದಿ|| ಶ್ರೀಮತಿ ಅಂತೋಣಮ್ಮ ಮತ್ತು ದಿ|| ಶ್ರೀ ಮರಿಸ್ವಾಮಪ್ಪ ಹಾಗೂ<br />
+                  ದಿ|| ಶ್ರೀಮತಿ ತೆರೇಸಮ್ಮ ಮತ್ತು ದಿ|| ಶ್ರೀ ಅಂತೋಣಪ್ಪ ರವರ ಮೊಮ್ಮಗ
+                </p>
+                <p class="family-address" style="margin:8px 0 0;">
+                  ನಂ. 2, 3, ಅರೆಕೆರೆ, ಬೆಂಗಳೂರು - 560 076.
+                </p>
+              </div>
+            </div>
+
+            <div class="family-divider" aria-hidden="true"></div>
+
+            <p class="family-reception-host">
+              <strong>ದಿನಾಂಕ 28-01-2027, ಗುರುವಾರ</strong><br />
+              ವಿವಾಹ ಬಲಿಪೂಜೆ: ಬೆಳಿಗ್ಗೆ 10:30 ಕ್ಕೆ · ಸೆಂಟ್ ಫ್ರಾನ್ಸಿಸ್ ಝೇವಿಯರ್ಸ್ ಕ್ಯಾಥೆಡ್ರಲ್, ಫ್ರೇಜರ್ ಟೌನ್, ಬೆಂಗಳೂರು - 560005.<br />
+              ಭೋಜನೆ: ಮಧ್ಯಾಹ್ನ 12:00 ಕ್ಕೆ · ಕಿಂಗ್ಸ್ ಗ್ರ್ಯಾಂಡ್ ಕಮ್ಯೂನಿಟಿ ಹಾಲ್, ಫ್ರೇಜರ್ ಟೌನ್, ಬೆಂಗಳೂರು - 560005.
+            </p>
+
+            <div class="family-divider" aria-hidden="true"></div>
+
+            <p class="family-reception-host">
+              <strong>ಆರತಕ್ಷತೆ — ಭಾನುವಾರ, 31-01-2027, ಸಂಜೆ 6:00 ಕ್ಕೆ</strong><br />
+              ಕಿಂಗ್ಸ್ ಕೋರ್ಟ್, ಗೇಟ್ ನಂ. 5, ಪ್ಯಾಲೇಸ್ ಗ್ರೌಂಡ್, ಬಳ್ಳಾರಿ ರಸ್ತೆ, ಬೆಂಗಳೂರು - 560080.
+            </p>
+
+            <a class="family-phone" href="tel:+919632925303">ಸಂಪರ್ಕ: 96329 25303</a>
+          </div>
+        </div>
+      </section>
+
+      <div class="floral-divider" aria-hidden="true">
+        <img src="assets/images/floral-divider-v2.webp" alt="" />
+      </div>
+
+      <!-- PRESENCE / GIFTS -->
+      <section class="gifts-section section-pad">
+        <div class="gift-bloom" aria-hidden="true"><i></i><i></i><i></i></div>
+
+        <div class="gift-copy reveal">
+          <span class="eyebrow">With all our hearts</span>
+          <h2>Your presence is our present</h2>
+          <p><span data-bind="copy.gifts"></span></p>
+        </div>
+      </section>
+
+      <div class="floral-divider" aria-hidden="true">
+        <img src="assets/images/floral-divider-v2.webp" alt="" />
+      </div>
+
+      <!-- CLOSING ARCH -->
+      <footer class="closing-section">
+        <div class="closing-arch reveal">
+          <span class="ornament light" aria-hidden="true"><i></i></span>
+
+          <p class="bismillah closing-quote" data-bind="copy.dua"></p>
+          <p class="dua-translation" data-bind="copy.duaTranslation"></p>
+
+          <h2 data-bind="copy.closing"></h2>
+          <div id="closingNames" class="closing-names"></div>
+          <small id="closingDetails"></small>
+
+          <p class="closing-compliments">
+            With Best Compliments From Mr. Terence Frank, Relatives &amp; Friends
+          </p>
+          <a class="closing-contact" href="tel:+919632925303">
+            No. 14/1, Mariyannapalya, Bengaluru - 560 024 · Mob: 96329 25303
+          </a>
+        </div>
+      </footer>
+    </main>
+
+    <footer class="invitation-footer-mark" aria-label="Divitha and Vineeth wedding monogram">
+      <span class="invitation-footer-mark__rule" aria-hidden="true"></span>
+      <span class="invitation-footer-mark__name">Divitha &amp; Vineeth</span>
+      <span class="invitation-footer-mark__meta">January 28 &amp; 31, 2027 · Bengaluru</span>
+    </footer>
+  </body>
+</html>
