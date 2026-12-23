@@ -370,12 +370,17 @@
   font-size: .85rem;
 }
 
-/* Closing arch quote override so Matthew 19:6 wraps cleanly on small screens */
+/* Closing arch quote override so Matthew 19:6 renders LTR and wraps cleanly */
 .closing-section .bismillah[data-bind="copy.dua"] {
+  direction: ltr;
+  unicode-bidi: normal;
   white-space: normal;
   font-size: clamp(1.18rem, 3.6vw, 1.85rem);
   line-height: 1.38;
   max-width: 560px;
+}
+.closing-arch small {
+  line-height: 1.9;
 }
 .closing-compliments {
   margin-top: 14px;
@@ -383,6 +388,40 @@
   font-style: italic;
   font-size: .9rem;
   color: #775e4a;
+}
+.hero-closing {
+  line-height: 1.85;
+}
+/* Reception line inside Scratch-to-Reveal date card */
+.date-reveal {
+  top: 32%;
+  bottom: 24%;
+}
+.date-reception {
+  margin-top: clamp(6px, 1.6vw, 14px);
+  padding-top: clamp(5px, 1.4vw, 11px);
+  border-top: 1px solid rgba(184, 138, 69, 0.38);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+.date-reception-label {
+  font-family: var(--font-body);
+  font-size: clamp(.44rem, 1.3vw, .58rem);
+  font-weight: 600;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: #91643d;
+  line-height: 1.1;
+}
+.date-reception-meta {
+  font-family: var(--font-display);
+  font-size: clamp(.66rem, 2.3vw, 1rem);
+  font-weight: 600;
+  color: var(--plum);
+  line-height: 1.15;
+  white-space: nowrap;
 }
 .closing-contact {
   display: inline-block;
@@ -392,6 +431,7 @@
   font-size: .64rem;
   font-weight: 600;
   letter-spacing: .16em;
+  line-height: 1.8;
   color: #805634;
   text-decoration: none;
   border-bottom: 1px solid rgba(184, 138, 69, 0.5);

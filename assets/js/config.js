@@ -10,7 +10,7 @@ window.INVITATION_CONFIG = {
     bride: {
       name: "Divitha Clarene Y. P.",
       displayFirst: "Divitha",
-      displayLast: "Clarene Y. P.",
+      displayLast: "Clarene",
       titlePrefix: "Chi. Sou.",
       degree: "BBA / MBA",
       relation: "Daughter of",
@@ -45,7 +45,8 @@ window.INVITATION_CONFIG = {
     verseRef: "Matthew 19:6",
     welcomeLine: "Together with their families\ncordially invite you and your family",
     invitation: "to celebrate the holy matrimony of",
-    heroClosing: "Thursday, 28th January 2027 · Bengaluru",
+    heroClosing:
+      "Wedding Mass · Thu, 28th Jan 2027 · 10:30 AM\nReception · Sun, 31st Jan 2027 · 6:00 PM\nBengaluru",
     welcomeTitle: "A Beautiful Beginning",
     welcomeBody:
       "With hearts full of gratitude and God's abundant grace, Mrs. Pushpa Kumari. R & Late Mr. Yohan Raju. J solicit your gracious presence with family & friends on the auspicious occasion of the marriage of their daughter. Your prayers, blessings, and presence will make our joy complete.",

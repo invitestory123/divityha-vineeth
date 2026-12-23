@@ -76,7 +76,9 @@
 
     const closingDetails = $('#closingDetails');
     if (closingDetails) {
-      closingDetails.textContent = `${config.wedding.date} · ${config.wedding.day} · ${config.wedding.time}`;
+      closingDetails.innerHTML =
+        `Wedding Mass: ${config.wedding.date} · ${config.wedding.day} · ${config.wedding.time}` +
+        `<br>Reception: January 31, 2027 · Sunday · 6:00 PM`;
     }
 
     const mapLink = $('#mapLink');
@@ -497,11 +499,11 @@
     }
 
     const saveDateBtn = $('#saveDateBtn');
-    if (saveDateBtn && allRecords[0]) {
+    if (saveDateBtn && allRecords.length) {
       saveDateBtn.setAttribute('data-cal-trigger', '');
       saveDateBtn.addEventListener('click', e => {
         e.stopPropagation();
-        showCalMenu(saveDateBtn, [allRecords[0]], 'divitha-vineeth-wedding-mass.ics', 'Wedding Mass · Jan 28, 2027');
+        showCalMenu(saveDateBtn, allRecords, 'divitha-vineeth-wedding.ics', 'Wedding & Reception · Jan 28 & 31');
       });
     }
   }
