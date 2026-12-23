@@ -26,10 +26,10 @@
     <link rel="stylesheet" href="assets/css/v3-motion.css?v=3.4" />
     <link rel="stylesheet" href="assets/css/v4-polish.css?v=4.2" />
     <link rel="stylesheet" href="assets/css/v5-playback.css?v=5" />
-    <link rel="stylesheet" href="assets/css/custom.css?v=1" />
+    <link rel="stylesheet" href="assets/css/custom.css?v=2" />
 
-    <script src="assets/js/config.js?v=1" defer></script>
-    <script src="assets/js/app.js?v=1" defer></script>
+    <script src="assets/js/config.js?v=2" defer></script>
+    <script src="assets/js/app.js?v=2" defer></script>
     <script src="assets/js/v3-motion.js?v=3.4" defer></script>
     <script src="assets/js/v5-playback.js?v=5.2" defer></script>
     <script src="assets/js/v4-gallery.js?v=4.1" defer></script>
@@ -224,39 +224,45 @@
         <img src="assets/images/floral-divider-v2.webp" alt="" />
       </div>
 
-      <!-- EDITORIAL GALLERY -->
-      <section class="amber-editorial-section section-pad" aria-label="The atmosphere">
+      <!-- EDITORIAL GALLERY: COUPLE PHOTOS -->
+      <section class="amber-editorial-section section-pad" aria-label="Our moments">
         <div class="section-shell">
           <header class="section-heading">
-            <span class="eyebrow">The atmosphere</span>
-            <h2>An evening in bloom</h2>
+            <span class="eyebrow">Our moments</span>
+            <h2>Forever begins here</h2>
             <span class="ornament" aria-hidden="true"><i></i></span>
           </header>
           <div
-            class="amber-editorial-track"
+            class="amber-editorial-track couple-gallery-track"
             id="amberEditorialTrack"
             tabindex="0"
             role="region"
-            aria-label="Wedding details. Swipe or use the arrow keys to explore."
+            aria-label="Couple photos. Swipe or use the arrow keys to explore."
           >
-            <figure class="amber-editorial-slide">
-              <img src="media/gallery/01-v2.webp" alt="Ivory roses and mogra frame a candlelit sandstone courtyard wedding stage" loading="lazy" />
-              <figcaption><span>01 / The setting</span>Where the celebration begins</figcaption>
+            <figure class="amber-editorial-slide couple-slide-1" data-lightbox-index="0" role="button" tabindex="0" aria-label="View photo 1 full size">
+              <img src="media/couple/01-forehead.webp" alt="Divitha and Vineeth forehead to forehead in soft warm light" loading="lazy" />
+              <figcaption><span>01 / Together</span>Forever in each other's arms</figcaption>
             </figure>
-            <figure class="amber-editorial-slide">
-              <img src="media/gallery/02-v2.webp" alt="Fine jewelry and silk embroidery in warm candlelight" loading="lazy" />
-              <figcaption><span>02 / The details</span>Every little detail, held dear</figcaption>
+            <figure class="amber-editorial-slide couple-slide-2" data-lightbox-index="1" role="button" tabindex="0" aria-label="View photo 2 full size">
+              <img src="media/couple/02-full-length.webp" alt="Divitha and Vineeth holding hands and smiling at each other" loading="lazy" />
+              <figcaption><span>02 / Hand in hand</span>Stepping into our next chapter</figcaption>
             </figure>
-            <figure class="amber-editorial-slide">
-              <img src="media/gallery/03-v2.webp" alt="An elegant courtyard dinner with ivory flowers and warm candlelight" loading="lazy" />
-              <figcaption><span>03 / Together</span>A table filled with love</figcaption>
+            <figure class="amber-editorial-slide couple-slide-3" data-lightbox-index="2" role="button" tabindex="0" aria-label="View photo 3 full size">
+              <img src="media/couple/03-closeup.webp" alt="Close-up of Divitha smiling beside Vineeth" loading="lazy" />
+              <figcaption><span>03 / Joy &amp; grace</span>Every smile, a blessing</figcaption>
+            </figure>
+            <figure class="amber-editorial-slide couple-slide-4" data-lightbox-index="3" role="button" tabindex="0" aria-label="View photo 4 full size">
+              <img src="media/couple/04-walk.webp" alt="Divitha looking back smiling while holding Vineeth's arm" loading="lazy" />
+              <figcaption><span>04 / Always</span>Walking forward as one</figcaption>
             </figure>
           </div>
-          <div class="amber-editorial-dots" aria-label="Choose a wedding detail">
-            <button type="button" data-editorial-slide="0" aria-label="View the setting" aria-pressed="true"></button>
-            <button type="button" data-editorial-slide="1" aria-label="View the details" aria-pressed="false"></button>
-            <button type="button" data-editorial-slide="2" aria-label="View the dinner" aria-pressed="false"></button>
+          <div class="amber-editorial-dots" aria-label="Choose a photo">
+            <button type="button" data-editorial-slide="0" aria-label="View photo 1" aria-pressed="true"></button>
+            <button type="button" data-editorial-slide="1" aria-label="View photo 2" aria-pressed="false"></button>
+            <button type="button" data-editorial-slide="2" aria-label="View photo 3" aria-pressed="false"></button>
+            <button type="button" data-editorial-slide="3" aria-label="View photo 4" aria-pressed="false"></button>
           </div>
+          <p class="gallery-hint">Tap any photo to view full size</p>
         </div>
       </section>
 

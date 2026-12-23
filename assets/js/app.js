@@ -770,6 +770,80 @@
     });
   }
 
+  /* --- Lightbox for Couple Photos --- */
+  function initLightbox() {
+    const triggers = $$('[data-lightbox-index]');
+    const photos = config.media?.gallery || [];
+    if (!triggers.length || !photos.length) return;
+
+    const modal = document.createElement('div');
+    modal.className = 'photo-lightbox';
+    modal.setAttribute('role', 'dialog');
+    modal.setAttribute('aria-modal', 'true');
+    modal.setAttribute('aria-label', 'Couple photo viewer');
+    modal.hidden = true;
+    modal.innerHTML = `
+      <button type="button" class="photo-lightbox-close" aria-label="Close photo">&times;</button>
+      <button type="button" class="photo-lightbox-nav prev" aria-label="Previous photo">&lsaquo;</button>
+      <img src="" alt="" />
+      <button type="button" class="photo-lightbox-nav next" aria-label="Next photo">&rsaquo;</button>
+      <p class="photo-lightbox-caption"></p>
+    `;
+    document.body.appendChild(modal);
+
+    const imgEl = modal.querySelector('img');
+    const capEl = modal.querySelector('.photo-lightbox-caption');
+    const closeBtn = modal.querySelector('.photo-lightbox-close');
+    const prevBtn = modal.querySelector('.photo-lightbox-nav.prev');
+    const nextBtn = modal.querySelector('.photo-lightbox-nav.next');
+    let current = 0;
+
+    function show(idx) {
+      current = (idx + photos.length) % photos.length;
+      const item = photos[current];
+      imgEl.src = item.src;
+      imgEl.alt = item.alt || '';
+      capEl.textContent = item.caption || '';
+      modal.hidden = false;
+      document.body.style.overflow = 'hidden';
+      closeBtn.focus();
+    }
+
+    function hide() {
+      modal.hidden = true;
+      document.body.style.overflow = '';
+    }
+
+    triggers.forEach(el => {
+      el.addEventListener('click', () => show(Number(el.dataset.lightboxIndex)));
+      el.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          show(Number(el.dataset.lightboxIndex));
+        }
+      });
+    });
+
+    closeBtn.addEventListener('click', hide);
+    prevBtn.addEventListener('click', e => {
+      e.stopPropagation();
+      show(current - 1);
+    });
+    nextBtn.addEventListener('click', e => {
+      e.stopPropagation();
+      show(current + 1);
+    });
+    modal.addEventListener('click', e => {
+      if (e.target === modal) hide();
+    });
+    document.addEventListener('keydown', e => {
+      if (modal.hidden) return;
+      if (e.key === 'Escape') hide();
+      else if (e.key === 'ArrowLeft') show(current - 1);
+      else if (e.key === 'ArrowRight') show(current + 1);
+    });
+  }
+
   function init() {
     populateContent();
     initHeroAndAudio();
@@ -779,6 +853,7 @@
     initDressPalette();
     initEvents();
     initLangToggle();
+    initLightbox();
   }
 
   if (document.readyState === 'loading') {

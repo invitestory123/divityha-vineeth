@@ -69,19 +69,24 @@ window.INVITATION_CONFIG = {
     music: "./media/bgm.mp3",
     gallery: [
       {
-        src: "./media/gallery/01-v2.webp",
-        alt: "Ivory roses and jasmine frame a candlelit sandstone courtyard wedding stage",
-        caption: "Where the celebration begins"
+        src: "./media/couple/01-forehead.webp",
+        alt: "Divitha and Vineeth forehead to forehead in soft warm light",
+        caption: "Forever in each other's arms"
       },
       {
-        src: "./media/gallery/02-v2.webp",
-        alt: "Fine bridal jewelry and silk embroidery bathed in warm candlelight",
-        caption: "Every little detail, held dear"
+        src: "./media/couple/02-full-length.webp",
+        alt: "Divitha and Vineeth holding hands and smiling at each other",
+        caption: "Stepping into our next chapter"
       },
       {
-        src: "./media/gallery/03-v2.webp",
-        alt: "An elegant courtyard feast with ivory flowers and warm golden candlelight",
-        caption: "A table filled with love"
+        src: "./media/couple/03-closeup.webp",
+        alt: "Close-up of Divitha smiling beside Vineeth",
+        caption: "Every smile, a blessing"
+      },
+      {
+        src: "./media/couple/04-walk.webp",
+        alt: "Divitha looking back smiling while holding Vineeth's arm",
+        caption: "Walking forward as one"
       }
     ]
   },
